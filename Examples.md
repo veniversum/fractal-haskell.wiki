@@ -1,1 +1,1 @@
-Welcome to the fractal-haskell wiki!
+<iframe src="http://gfycat.com/ifr/AdorableUnknownHippopotamus" frameborder="0" scrolling="no" width="1400" height="800" style="-webkit-backface-visibility: hidden;-webkit-transform: scale(1);" ></iframe>
